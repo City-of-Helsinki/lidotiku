@@ -1,3 +1,5 @@
+import json
+
 import pytest
 from django.contrib.gis.geos import GEOSGeometry, Point
 from django.urls import reverse
@@ -205,7 +207,7 @@ def test_multple_source_multiple_counters_distance_filter(api_client, middle_cou
 def test_geojson_area_filter(api_client, geojson_area):
     url = reverse("counter-list")
     response = api_client.post(url, data=geojson_area, format="json")
-    geometry = GEOSGeometry(str(geojson_area), srid=4326)
+    geometry = GEOSGeometry(json.dumps(geojson_area), srid=4326)
     response_counters = response.data["features"]
     for counter in response_counters:
         counter_point = Point(
