@@ -1,3 +1,4 @@
+import json
 from dataclasses import dataclass
 from datetime import datetime
 
@@ -219,7 +220,7 @@ class CounterViewSet(
                 status=400,
             )
         try:
-            geometry = GEOSGeometry(str(geojson_data), srid=4326)
+            geometry = GEOSGeometry(json.dumps(geojson_data), srid=4326)
             counters = Counter.objects.filter(geom__within=geometry)
             serializer = self.get_serializer(counters, many=True)
             data = {"type": "FeatureCollection", "features": serializer.data}
