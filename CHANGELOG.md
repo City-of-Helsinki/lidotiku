@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.6.1](https://github.com/City-of-Helsinki/lidotiku/compare/lidotiku-v1.6.0...lidotiku-v1.6.1) (2027-01-02)
+
+
+### Bug Fixes
+
+* Correct access logs and filter health checks ([9f5a19c](https://github.com/City-of-Helsinki/lidotiku/commit/9f5a19cfd285f695c204bca0927a055840603dae))
+* Use json.dumps for GeoJSON data in geometry creation ([4d6fa45](https://github.com/City-of-Helsinki/lidotiku/commit/4d6fa45f7eccd6e3927a5ea98beb829aaf450027))
+
+
+### Dependencies
+
+* Bump django from 5.2.17 to 5.2.20 ([ae413a0](https://github.com/City-of-Helsinki/lidotiku/commit/ae413a06c6bdb77bc589ccfa19820ceb984adeb2))
+* Bump sqlparse from 0.6.0 to 0.6.1 ([aff5e68](https://github.com/City-of-Helsinki/lidotiku/commit/aff5e68887483df00c4eada1cab0a559cf9ca7a7))
+
 ## [1.6.0](https://github.com/City-of-Helsinki/lidotiku/compare/lidotiku-v1.5.9...lidotiku-v1.6.0) (2026-11-12)
 
 
